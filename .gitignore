@@ -14,8 +14,8 @@ dist/
 downloads/
 eggs/
 .eggs/
-lib/
-lib64/
+/lib/
+/lib64/
 parts/
 sdist/
 var/
@@ -221,3 +221,24 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Node / Next.js / Frontend
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+.env.*
+!.env.example
+
+# SQLite / Local DB
+*.db
+*.db-wal
+*.db-shm
+
+# Unit 1 data volume
+data/*.db*
+
+data/imports/
+
+# AI-DLC local workflow artifacts & audit logs
+aidlc-docs/
